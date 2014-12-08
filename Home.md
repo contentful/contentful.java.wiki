@@ -1,1 +1,1 @@
-Welcome to the contentful.java wiki!
+Java SDK for Contentful's Content Delivery API.
