@@ -78,7 +78,7 @@ client.assets().async().fetchAll(callback);
 client.assets().rx().fetchAll(); // returns an Observable
 ```
 
-#### 3.x
+#### 3+
 ```java
 // Blocking
 client.fetch(CDAAsset.class).all();
